@@ -41,7 +41,7 @@ workflows:
     instance_type: mac_mini_m2
     max_build_duration: 90
     integrations:
-      app_store_connect: LumeBeauty-ASC
+            app_store_connect: "Codemagic Tesham"
     environment:
       xcode: latest
       ios_signing: *signing
