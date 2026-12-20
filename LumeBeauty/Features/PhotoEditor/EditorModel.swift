@@ -96,7 +96,7 @@ final class EditorModel: ObservableObject {
                 let end = CMTime(seconds: duration * recipe.end, preferredTimescale: 600)
                 item.forwardPlaybackEndTime = end
                 item.reversePlaybackEndTime = start
-                player?.seek(
+                _ = await player?.seek(
                     to: time < start || time >= end ? start : time, toleranceBefore: .zero, toleranceAfter: .zero)
             }
         } catch is CancellationError {} catch { message = error.localizedDescription }
